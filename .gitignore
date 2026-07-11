@@ -1,0 +1,39 @@
+# Build artifacts
+*.xpi
+dist/
+build/
+web-ext-artifacts/
+
+# Dependencies
+node_modules/
+
+# Test / coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.tmp/
+tmp/
+
+# Environment
+.env
+.env.*
+
+# Firefox / web-ext
+.mozilla/
+web-ext-profile/
